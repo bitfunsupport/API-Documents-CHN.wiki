@@ -1,6 +1,6 @@
 # Coinbene API
 
- <a href="https://github.com/Coinbene/API-Documents-CHN/wiki/0.0.0-Coinbene-API%E6%96%87%E6%A1%A3">API简介</a>
+ <a href="https://github.com/bitfunsupport/API-Documents-CHN/wiki/0.0.0-Coinbene-API%E6%96%87%E6%A1%A3">API简介</a>
 
 # 认证与权限
 
