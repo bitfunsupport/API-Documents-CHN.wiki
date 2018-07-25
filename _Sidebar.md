@@ -1,4 +1,4 @@
-# Coinbene API
+# Bitfun API
 
  <a href="https://github.com/bitfunsupport/API-Documents-CHN/wiki/0.0.0-Bitfun-API%E6%96%87%E6%A1%A3">API简介</a>
 
